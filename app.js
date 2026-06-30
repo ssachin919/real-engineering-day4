@@ -1,1 +1,5 @@
-console.log("Welcome to Day 4 Git Basics");
+function greetUser(name) {
+    return `Namaste! ${name}. Welcome to Git basics!`;
+}
+
+console.log(greetUser("Sachin"));
